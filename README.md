@@ -18,3 +18,15 @@ I learned that a Flutter project must have platform support for the device it ru
 - Read error messages carefully, since they often contain the fix.
 - Check the available devices before running.
 - Commit to GitHub regularly with clear commit messages.
+
+# Lab Activity 1: Discussion
+I integrated the image into newsfeed_card.dart by adding a hasImage
+boolean and an optional imageUrl to NewsFeedCard. In build(), I used
+`if (hasImage) _buildImage()`, so the image area only appears when
+hasImage is true. _buildImage() shows Image.network when an imageUrl
+is provided, and falls back to a Placeholder widget when there is no
+URL or the image fails to load. This makes each post dynamic: a post
+with hasImage: false shows only text, and one with hasImage: true
+shows the image area. I also replaced the profile icon with a
+CircleAvatar and moved the Like, Comment, and Share buttons into a
+reusable PostActionButton widget.
