@@ -30,3 +30,19 @@ with hasImage: false shows only text, and one with hasImage: true
 shows the image area. I also replaced the profile icon with a
 CircleAvatar and moved the Like, Comment, and Share buttons into a
 reusable PostActionButton widget.
+
+# Lab Activity 2: Discussion
+I managed the posts efficiently by storing the data in a list of maps
+and building the cards with ListView.builder, so one NewsFeedCard
+widget is reused for all 10 posts. Each map sets the name, content,
+likes, date, and whether the post has an image placeholder. The 20
+notifications use the same idea with ListView.separated and a reusable
+Notification widget. For the dynamic AppBar, I created a titles list
+and used the selected tab index to choose the title. I added a third
+BottomNavigationBarItem and a matching Profile page. I renamed the app
+to Chirp and changed the palette in constants.dart.
+Challenges: Notification conflicts with Flutter's built-in class, so I
+imported it with an alias (as notif). My new code also did not apply
+at first because some files were not saved correctly, and notification.dart
+was empty. I fixed it by checking file contents with Select-String,
+re-pasting the code in VS Code, and restarting the app.
